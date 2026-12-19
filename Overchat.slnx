@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/building-blocks/">
+    <Project Path="src/building-blocks/Overchat.BuildingBlocks.csproj" />
+  </Folder>
+</Solution>
