@@ -91,7 +91,7 @@ overchat/
 
 ### Prerequisites
 
-- [.NET SDK 8](https://dotnet.microsoft.com/download)
+- [.NET SDK 11](https://dotnet.microsoft.com/download)
 - [Node.js LTS](https://nodejs.org/)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) with the WSL2 backend
 
