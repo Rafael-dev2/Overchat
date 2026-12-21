@@ -3,6 +3,5 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Overchat" Version="0.1.0" />
   </ItemGroup>
 </Project>
