@@ -5,7 +5,7 @@ Thanks for your interest in contributing! This document describes how to set up 
 ## Getting started
 
 1. Fork and clone the repository.
-2. Make sure you have the prerequisites listed in the [README](README.md): .NET SDK 8, Node.js LTS, and Docker Desktop (WSL2).
+2. Make sure you have the prerequisites listed in the [README](README.md): .NET SDK 11, Node.js LTS, and Docker Desktop (WSL2).
 3. Start the local infrastructure:
 
    ```bash

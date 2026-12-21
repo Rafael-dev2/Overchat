@@ -491,4 +491,5 @@ dist/
 .env
 .env.*
 !.env.example
+# The Plan Should Be Ignored
 overchat-project-plan.md
